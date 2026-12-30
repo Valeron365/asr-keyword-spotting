@@ -1,0 +1,9 @@
+torch==2.4.1
+torchaudio==2.4.1
+transformers==4.46.3
+soundfile>=0.12.1
+flashlight-text>=0.0.4
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+tqdm>=4.66.0
